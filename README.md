@@ -3,7 +3,8 @@
 <div>
 <img width="330" src="./img/eren_chained_cave.jpg" align="right" />
 
-### About
+### Soham Mitra (SohamXYZ)
+- **Website:** [sohamxyz.com](https://www.sohamxyz.com/)
 - **Location:** Kolkata, India.
 - **Focus:** Low-latency web tools, automation pipelines, on-device ML.
 - **Hardware constraint:** Everything built and benchmarked on a 2013 Pentium G2020 (4 GB RAM). If it doesn't run at 60fps on legacy hardware, it's bloatware.
@@ -15,7 +16,10 @@
 <img width="330" src="./img/eren_sea_point.png" align="right" />
 
 ### Projects
-- **[OpenBoard](https://sohamxyz.com/openboard)** — Digital SAT drill engine with embedded Desmos. Under 100ms load time.
+- **[Orbent](https://orbent.tech)** — Social buyer intelligence (ReddLeads v2).
+- **[CashAuth](https://cashauth.com)** — Direct Stripe payments and Discord access with zero escrow.
+- **[OpenBoard](https://www.sohamxyz.com/openboard)** — Digital SAT, AP & ACT drill engine with embedded Desmos. Under 100ms load time.
+- **[FourX](https://www.sohamxyz.com/fourx/)** — 18-type chart trainer and matchup quiz.
 - **[ReddLeads](https://reddleads.com)** — Automated B2B lead generation engine using semantic intent signals.
 - **[DekhoAI](https://github.com/SohamXYZDev/apnaai)** — Offline Hindi voice assistant for budget Android phones using Whisper.cpp.
 - **[SimplePolymarketPaperEngine](https://github.com/SohamXYZDev/SimplePolymarketPaperEngine)** — Prediction market orderbook simulator with L2 VWAP slippage.
@@ -38,9 +42,10 @@
 
 ### Links & Contact
 <p align="center">
-  <a href="https://sohamxyz.com"><img src="https://img.shields.io/badge/WEBSITE-0077b6?style=for-the-badge"/></a>
-  <a href="https://linkedin.com/in/sohamxyz"><img src="https://img.shields.io/badge/LINKEDIN-0077b6?style=for-the-badge"/></a>
-  <a href="https://twitter.com/SohamXYZDev"><img src="https://img.shields.io/badge/TWITTER-0077b6?style=for-the-badge"/></a>
+  <a href="https://www.sohamxyz.com/"><img src="https://img.shields.io/badge/WEBSITE-0077b6?style=for-the-badge"/></a>
+  <a href="https://www.linkedin.com/in/sohamxyz/"><img src="https://img.shields.io/badge/LINKEDIN-0077b6?style=for-the-badge"/></a>
+  <a href="https://x.com/sohamxyz"><img src="https://img.shields.io/badge/X-0077b6?style=for-the-badge"/></a>
+  <a href="https://dev.to/sohamxyzdev"><img src="https://img.shields.io/badge/DEV.TO-0077b6?style=for-the-badge"/></a>
   <a href="mailto:soham@sohamxyz.com"><img src="https://img.shields.io/badge/EMAIL-0077b6?style=for-the-badge"/></a>
 </p>
 
