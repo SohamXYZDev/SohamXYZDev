@@ -17,13 +17,15 @@
 
 ### Projects
 - **[Orbent](https://orbent.tech)** — Social buyer intelligence (ReddLeads v2).
-- **[CashAuth](https://cashauth.com)** — Direct Stripe payments and Discord access with zero escrow.
-- **[OpenBoard](https://www.sohamxyz.com/openboard)** — Digital SAT, AP & ACT drill engine with embedded Desmos. Under 100ms load time.
+- **[CashAuth](https://cashauth.com)** — Direct Stripe payments, recurring billing, and gated access with zero escrow.
+- **[OpenBoard](https://www.sohamxyz.com/openboard/)** — Digital SAT, AP & ACT drill engine with embedded Desmos. Under 100ms load time.
 - **[FourX](https://www.sohamxyz.com/fourx/)** — 18-type chart trainer and matchup quiz.
 - **[ReddLeads](https://reddleads.com)** — Automated B2B lead generation engine using semantic intent signals.
-- **[DekhoAI](https://github.com/SohamXYZDev/apnaai)** — Offline Hindi voice assistant for budget Android phones using Whisper.cpp.
+- **[DekhoAI](https://github.com/SohamXYZDev/ApnaAI)** — Offline Hindi voice assistant for budget Android phones using Whisper.cpp.
 - **[SimplePolymarketPaperEngine](https://github.com/SohamXYZDev/SimplePolymarketPaperEngine)** — Prediction market orderbook simulator with L2 VWAP slippage.
 - **[CheckMyMedia](https://github.com/SohamXYZDev/CheckMyMedia)** — Real-time AI media detection and sentiment verification via Gemma 3.
+- **[lifecycle-skill](https://github.com/SohamXYZDev/lifecycle-skill)** — Open-source agent workflow for high-EV solo execution with approval gates.
+- **[oss-contributor-skill](https://github.com/SohamXYZDev/oss-contributor-skill)** — Pre-flight workflow for high-signal open-source pull requests.
 
 <br clear="both" />
 
@@ -34,7 +36,7 @@
 ### Open Source
 - **[psychopy/psychopy](https://github.com/psychopy/psychopy)** (2.1k ⭐) — Hardware keyboard event backend & sub-millisecond response timing ([Merged PR #7838](https://github.com/psychopy/psychopy/pull/7838))
 - **[raphaelvallat/pingouin](https://github.com/raphaelvallat/pingouin)** (1.9k ⭐) — Statistical package for Python: explicit error validation & bytecode safety ([Merged PR #555](https://github.com/raphaelvallat/pingouin/pull/555))
-- **[jspsych/jsPsych](https://github.com/jspsych/jsPsych)** (1.2k ⭐) — Core experiment runtime & timeline engine ([Merged PR #3725](https://github.com/jspsych/jsPsych/pull/3725))
+- **[jspsych/jsPsych](https://github.com/jspsych/jsPsych)** (1.2k ⭐) — Core experiment runtime & timeline engine ([Merged PR #3725](https://github.com/jspsych/jsPsych/pull/3725), [Merged PR #3730](https://github.com/jspsych/jsPsych/pull/3730))
 
 <br clear="both" />
 
