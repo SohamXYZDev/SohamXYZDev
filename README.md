@@ -20,7 +20,6 @@
 - **[CashAuth](https://cashauth.com)** — Direct Stripe payments, recurring billing, and gated access with zero escrow.
 - **[OpenBoard](https://www.sohamxyz.com/openboard/)** — Digital SAT, AP & ACT drill engine with embedded Desmos. Under 100ms load time.
 - **[DekhoAI](https://github.com/SohamXYZDev/ApnaAI)** — Offline Hindi voice assistant for budget Android phones using Whisper.cpp.
-- **[SimplePolymarketPaperEngine](https://github.com/SohamXYZDev/SimplePolymarketPaperEngine)** — Prediction market orderbook simulator with L2 VWAP slippage.
 - **[lifecycle-skill](https://github.com/SohamXYZDev/lifecycle-skill)** — Open-source agent workflow for high-EV solo execution with approval gates.
 - **[oss-contributor-skill](https://github.com/SohamXYZDev/oss-contributor-skill)** — Pre-flight workflow for high-signal open-source pull requests.
 
