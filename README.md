@@ -19,11 +19,8 @@
 - **[Orbent](https://orbent.tech)** — Social buyer intelligence (ReddLeads v2).
 - **[CashAuth](https://cashauth.com)** — Direct Stripe payments, recurring billing, and gated access with zero escrow.
 - **[OpenBoard](https://www.sohamxyz.com/openboard/)** — Digital SAT, AP & ACT drill engine with embedded Desmos. Under 100ms load time.
-- **[FourX](https://www.sohamxyz.com/fourx/)** — 18-type chart trainer and matchup quiz.
-- **[ReddLeads](https://reddleads.com)** — Automated B2B lead generation engine using semantic intent signals.
 - **[DekhoAI](https://github.com/SohamXYZDev/ApnaAI)** — Offline Hindi voice assistant for budget Android phones using Whisper.cpp.
 - **[SimplePolymarketPaperEngine](https://github.com/SohamXYZDev/SimplePolymarketPaperEngine)** — Prediction market orderbook simulator with L2 VWAP slippage.
-- **[CheckMyMedia](https://github.com/SohamXYZDev/CheckMyMedia)** — Real-time AI media detection and sentiment verification via Gemma 3.
 - **[lifecycle-skill](https://github.com/SohamXYZDev/lifecycle-skill)** — Open-source agent workflow for high-EV solo execution with approval gates.
 - **[oss-contributor-skill](https://github.com/SohamXYZDev/oss-contributor-skill)** — Pre-flight workflow for high-signal open-source pull requests.
 
