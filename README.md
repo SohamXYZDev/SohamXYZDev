@@ -34,6 +34,7 @@
 <img width="330" src="./img/child_eren_smiling.png" align="right" />
 
 ### Open Source
+- **[pydata/xarray](https://github.com/pydata/xarray)** (4.3k ⭐) — N-D labeled arrays: nested dict & NumPy array `attrs` equivalence ([Merged PR #11782](https://github.com/pydata/xarray/pull/11782))
 - **[psychopy/psychopy](https://github.com/psychopy/psychopy)** (2.1k ⭐) — Hardware keyboard event backend & sub-millisecond response timing ([Merged PR #7838](https://github.com/psychopy/psychopy/pull/7838))
 - **[raphaelvallat/pingouin](https://github.com/raphaelvallat/pingouin)** (1.9k ⭐) — Statistical package for Python: explicit error validation & bytecode safety ([Merged PR #555](https://github.com/raphaelvallat/pingouin/pull/555))
 - **[jspsych/jsPsych](https://github.com/jspsych/jsPsych)** (1.2k ⭐) — Core experiment runtime & timeline engine ([Merged PR #3725](https://github.com/jspsych/jsPsych/pull/3725), [Merged PR #3730](https://github.com/jspsych/jsPsych/pull/3730))
