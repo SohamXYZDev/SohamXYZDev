@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08121e,50:0077b6,100:00b4d8&height=180&section=header&text=Soham%20Mitra&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Founder%20%E2%80%A2%20Scientific%20OSS%20%E2%80%A2%20Low-Latency%20Systems&descSize=15&descAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08121e,50:0077b6,100:00b4d8&height=180&section=header&text=Soham%20Mitra&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Founder%20%E2%80%A2%20Open%20Source%20%E2%80%A2%20Independent%20Researcher&descSize=15&descAlignY=55" width="100%"/>
 
 <table>
 <tr>
