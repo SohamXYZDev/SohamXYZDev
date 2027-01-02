@@ -20,8 +20,8 @@
 - **[CashAuth](https://cashauth.com)** — Direct Stripe payments, recurring billing, and gated access with zero escrow.
 - **[OpenBoard](https://www.sohamxyz.com/openboard/)** — Digital SAT, AP & ACT drill engine with embedded Desmos. Under 100ms load time.
 - **[DekhoAI](https://github.com/SohamXYZDev/ApnaAI)** — Offline Hindi voice assistant for budget Android phones using Whisper.cpp.
-- **[lifecycle-skill](https://github.com/SohamXYZDev/lifecycle-skill)** — Open-source agent workflow for high-EV solo execution with approval gates.
-- **[oss-contributor-skill](https://github.com/SohamXYZDev/oss-contributor-skill)** — Pre-flight workflow for high-signal open-source pull requests.
+- **[lifecycle-skill](https://github.com/SohamXYZDev/lifecycle-skill)** — Open-source agent workflow with approval gates (featured in [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) & [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit)).
+- **[oss-contributor-skill](https://github.com/SohamXYZDev/oss-contributor-skill)** — Pre-flight workflow for high-signal open-source PRs (featured in [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) & [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit)).
 
 <br clear="both" />
 
@@ -34,8 +34,6 @@
 - **[psychopy/psychopy](https://github.com/psychopy/psychopy)** (2.1k ⭐) — Hardware keyboard event backend & sub-millisecond response timing ([Merged PR #7838](https://github.com/psychopy/psychopy/pull/7838))
 - **[raphaelvallat/pingouin](https://github.com/raphaelvallat/pingouin)** (1.9k ⭐) — Statistical package for Python: explicit error validation & bytecode safety ([Merged PR #555](https://github.com/raphaelvallat/pingouin/pull/555))
 - **[jspsych/jsPsych](https://github.com/jspsych/jsPsych)** (1.2k ⭐) — Core experiment runtime & timeline engine ([Merged PR #3725](https://github.com/jspsych/jsPsych/pull/3725), [Merged PR #3730](https://github.com/jspsych/jsPsych/pull/3730))
-- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** (56.1k ⭐) — `lifecycle` & `oss-contributor` agent skills ([Merged #3830](https://github.com/sickn33/agentic-awesome-skills/pull/3830), [Merged #3834](https://github.com/sickn33/agentic-awesome-skills/pull/3834) via #3881)
-- **[rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit)** (3.0k ⭐) — Community Skills additions ([Merged PR #1797](https://github.com/rohitg00/awesome-claude-code-toolkit/pull/1797))
 - **[morluto/rea](https://github.com/morluto/rea)** (516.5k ⭐) — MSIX `AppxManifest.xml` domain parser ([Open PR #25217](https://github.com/morluto/rea/pull/25217))
 
 <br clear="both" />
