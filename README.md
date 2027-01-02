@@ -2,7 +2,7 @@
 
 <table>
 <tr>
-<td valign="top" width="58%">
+<td valign="middle" width="58%">
 
 ### Soham Mitra (SohamXYZ)
 - **Website:** [sohamxyz.com](https://www.sohamxyz.com/)
@@ -11,6 +11,7 @@
 - **Hardware constraint:** Everything built and benchmarked on a 2013 Pentium G2020 (4 GB RAM). If it doesn't run at 60fps on legacy hardware, it's bloatware.
 - **Stack:** Python, TypeScript, WebSockets, Fast APIs, Whisper.cpp.
 
+<br/>
 </td>
 <td valign="middle" width="42%">
   <img width="100%" src="./img/eren_chained_cave.jpg" />
@@ -25,7 +26,7 @@
 <td valign="middle" width="42%">
   <img width="100%" src="./img/eren_sea_point.png" />
 </td>
-<td valign="top" width="58%">
+<td valign="middle" width="58%">
 
 ### Projects
 - **[Orbent](https://orbent.tech)** — Social buyer intelligence (ReddLeads v2).
@@ -35,6 +36,7 @@
 - **[lifecycle-skill](https://github.com/SohamXYZDev/lifecycle-skill)** — Open-source agent workflow with approval gates (featured in [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (56.3k ⭐) & [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) (3.0k ⭐)).
 - **[oss-contributor-skill](https://github.com/SohamXYZDev/oss-contributor-skill)** — Pre-flight workflow for high-signal open-source PRs (featured in [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (56.3k ⭐) & [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) (3.0k ⭐)).
 
+<br/>
 </td>
 </tr>
 </table>
@@ -43,7 +45,7 @@
 
 <table>
 <tr>
-<td valign="top" width="58%">
+<td valign="middle" width="58%">
 
 ### Open Source
 - **[pydata/xarray](https://github.com/pydata/xarray)** (4.3k ⭐) — N-D labeled arrays: nested dict & NumPy array `attrs` equivalence ([Merged PR #11782](https://github.com/pydata/xarray/pull/11782))
@@ -52,6 +54,7 @@
 - **[jspsych/jsPsych](https://github.com/jspsych/jsPsych)** (1.2k ⭐) — Core experiment runtime & timeline engine ([Merged PR #3725](https://github.com/jspsych/jsPsych/pull/3725), [Merged PR #3730](https://github.com/jspsych/jsPsych/pull/3730))
 - **[morluto/rea](https://github.com/morluto/rea)** (516.5k ⭐) — MSIX `AppxManifest.xml` domain parser ([Open PR #25217](https://github.com/morluto/rea/pull/25217))
 
+<br/>
 </td>
 <td valign="middle" width="42%">
   <img width="100%" src="./img/child_eren_smiling.png" />
