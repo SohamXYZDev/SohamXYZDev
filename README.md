@@ -13,7 +13,7 @@
 
 ---
 
-<img width="330" src="./img/eren_sea_point.png" align="right" />
+<img width="330" src="./img/eren_sea_point.png" align="left" />
 
 ### Projects
 - **[Orbent](https://orbent.tech)** — Social buyer intelligence (ReddLeads v2).
