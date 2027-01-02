@@ -32,7 +32,7 @@
 - **[Orbent](https://orbent.tech)** — Social buyer intelligence (ReddLeads v2).
 - **[CashAuth](https://cashauth.com)** — Direct Stripe payments, recurring billing, and gated access with zero escrow.
 - **[OpenBoard](https://www.sohamxyz.com/openboard/)** — Digital SAT, AP & ACT drill engine with embedded Desmos. Under 100ms load time.
-- **[DekhoAI](https://github.com/SohamXYZDev/ApnaAI)** — Offline voice assistant (English & Indian languages) for budget Android phones using Whisper.cpp.
+- **[DekhoAI](https://github.com/SohamXYZDev/ApnaAI)** — Offline voice assistant (English & Indian languages) for visually impaired users on Android, powered by Whisper.cpp.
 - **[lifecycle-skill](https://github.com/SohamXYZDev/lifecycle-skill)** — Open-source agent workflow with approval gates (featured in [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (56.3k ⭐) & [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) (3.0k ⭐)).
 - **[oss-contributor-skill](https://github.com/SohamXYZDev/oss-contributor-skill)** — Pre-flight workflow for high-signal open-source PRs (featured in [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (56.3k ⭐) & [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) (3.0k ⭐)).
 
