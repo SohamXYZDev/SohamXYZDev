@@ -1,7 +1,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08121e,50:0077b6,100:00b4d8&height=180&section=header&text=Soham%20Mitra&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Engineer%20%E2%80%A2%20Low-Latency%20Tools%20%E2%80%A2%20Open%20Source&descSize=15&descAlignY=55" width="100%"/>
 
-<div>
-<img width="330" src="./img/eren_chained_cave.jpg" align="right" />
+<table>
+<tr>
+<td valign="top" width="58%">
 
 ### Soham Mitra (SohamXYZ)
 - **Website:** [sohamxyz.com](https://www.sohamxyz.com/)
@@ -9,11 +10,22 @@
 - **Focus:** Low-latency web tools, automation pipelines, on-device ML.
 - **Hardware constraint:** Everything built and benchmarked on a 2013 Pentium G2020 (4 GB RAM). If it doesn't run at 60fps on legacy hardware, it's bloatware.
 - **Stack:** Python, TypeScript, WebSockets, Fast APIs, Whisper.cpp.
-<br clear="both" />
 
----
+</td>
+<td valign="middle" width="42%">
+  <img width="100%" src="./img/eren_chained_cave.jpg" />
+</td>
+</tr>
+</table>
 
-<img width="330" src="./img/eren_sea_point.png" align="left" />
+<br/>
+
+<table>
+<tr>
+<td valign="middle" width="42%">
+  <img width="100%" src="./img/eren_sea_point.png" />
+</td>
+<td valign="top" width="58%">
 
 ### Projects
 - **[Orbent](https://orbent.tech)** — Social buyer intelligence (ReddLeads v2).
@@ -23,11 +35,15 @@
 - **[lifecycle-skill](https://github.com/SohamXYZDev/lifecycle-skill)** — Open-source agent workflow with approval gates (featured in [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (56.3k ⭐) & [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) (3.0k ⭐)).
 - **[oss-contributor-skill](https://github.com/SohamXYZDev/oss-contributor-skill)** — Pre-flight workflow for high-signal open-source PRs (featured in [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (56.3k ⭐) & [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) (3.0k ⭐)).
 
-<br clear="both" />
+</td>
+</tr>
+</table>
 
----
+<br/>
 
-<img width="330" src="./img/child_eren_smiling.png" align="right" />
+<table>
+<tr>
+<td valign="top" width="58%">
 
 ### Open Source
 - **[pydata/xarray](https://github.com/pydata/xarray)** (4.3k ⭐) — N-D labeled arrays: nested dict & NumPy array `attrs` equivalence ([Merged PR #11782](https://github.com/pydata/xarray/pull/11782))
@@ -36,9 +52,14 @@
 - **[jspsych/jsPsych](https://github.com/jspsych/jsPsych)** (1.2k ⭐) — Core experiment runtime & timeline engine ([Merged PR #3725](https://github.com/jspsych/jsPsych/pull/3725), [Merged PR #3730](https://github.com/jspsych/jsPsych/pull/3730))
 - **[morluto/rea](https://github.com/morluto/rea)** (516.5k ⭐) — MSIX `AppxManifest.xml` domain parser ([Open PR #25217](https://github.com/morluto/rea/pull/25217))
 
-<br clear="both" />
+</td>
+<td valign="middle" width="42%">
+  <img width="100%" src="./img/child_eren_smiling.png" />
+</td>
+</tr>
+</table>
 
----
+<br/>
 
 ### Links & Contact
 <p align="center">
@@ -55,4 +76,3 @@
   <img width="60%" src="./img/eren_eyes.png" /><br/>
   <img width="60%" src="./img/mikasa_eyes.png" />
 </p>
-</div>
